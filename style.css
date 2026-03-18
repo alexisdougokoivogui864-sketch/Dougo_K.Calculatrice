@@ -1,0 +1,152 @@
+body{
+font-family: Arial;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+}
+
+.calculator{
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 15px black;
+width:280px;
+text-align:center;
+}
+
+h2{
+margin-bottom:10px;
+}
+
+#display{
+width:100%;
+height:50px;
+font-size:20px;
+margin-bottom:10px;
+text-align:right;
+padding-right:10px;
+border:none;
+border-radius:5px;
+}
+
+.buttons{
+display:grid;
+grid-template-columns:repeat(4,60px);
+gap:10px;
+margin-bottom:10px;
+}
+
+button{
+height:50px;
+font-size:18px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+background:#444;
+color:white;
+}
+
+button:hover{
+background:#666;
+}
+
+.zero{
+grid-column:span 2;
+}
+
+.explainBtn{
+width:100%;
+margin-top:10px;
+background:#0077ff;
+color:white;
+}
+
+.explainBtn:hover{
+background:#3390ff;
+}
+
+.theme-selector{
+margin-top:10px;
+text-align:center;
+}
+
+.theme-selector select{
+padding:5px 10px;
+border-radius:5px;
+border:none;
+cursor:pointer;
+font-size:14px;
+}
+
+#explanation{
+margin-top:15px;
+background:#333;
+color:white;
+padding:10px;
+border-radius:5px;
+font-size:14px;
+min-height:60px;
+}
+
+/* 4 thèmes */
+
+body.dark{
+background:#1e1e1e;
+color:white;
+}
+
+.dark .calculator{
+background:#2c2c2c;
+}
+
+body.light{
+background:#f2f2f2;
+color:black;
+}
+
+.light .calculator{
+background:white;
+}
+
+.light button{
+background:#ddd;
+color:black;
+}
+
+body.blue{
+background:#0f2027;
+color:white;
+}
+
+.blue .calculator{
+background:#203a43;
+}
+
+.blue button{
+background:#2c5364;
+}
+
+body.green{
+background:#1f4037;
+color:white;
+}
+
+.green .calculator{
+background:#2c7744;
+}
+
+.green button{
+background:#3ca55c;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.container {
+  width: 100%;
+  max-width: 100%;
+}
